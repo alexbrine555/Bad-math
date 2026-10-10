@@ -1,0 +1,1 @@
+double root(float S, unsigned int n = 2, int x_0 = 1, int iterations = 5);
